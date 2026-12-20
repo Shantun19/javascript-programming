@@ -22,7 +22,7 @@ now, in back in time we will simplified that in compueter science terms ,
     the 0v will be consider as  0
 which is what people will call that computer can only understand 0s and 1s which is known as binary language/machine level language.
 
-as we know the psoitives things about the microprocessor but there is some negative thing also, that microprocessor is also considered as the dumb device because it cannot think.
+as we know the positives things about the microprocessor but there is some negative thing also, that microprocessor is also considered as the dumb device because it cannot think.
 so to do something you need to give instructions.
 like,
     instruction 1 - to add 2 numbers 
